@@ -23,6 +23,9 @@
                 <form method="post" action="/chats/<%=chat._id%>?_method=DELETE">
                     <button>Delete</button>
                 </form>
+                <form method="get" action="/chats/<%=chat._id%>">
+                    <button>Show</button>
+                </form>
             </div>
             <p> <i>Recieved by: <%=chat.to%></i></p>
             <hr>
