@@ -63,6 +63,7 @@ body{
 
 /* Cards */
 .card{
+    /* width: 100%; */
     border: none;
     margin-bottom: 2rem !important;
 }
@@ -89,12 +90,12 @@ body{
 /* new Page */
 
 .add-btn{
-    background-color: #02ffe195;
+    background-color: #4bf6e2;
     border: none;
 }
 /* edit page */
 .edit-btn{
-    background-color: #02ffe195;
+    background-color: #4bf6e2;
     border: none;
 }
 /* show page */
